@@ -955,6 +955,139 @@ table.data-table tbody tr:hover {
   }
 }
 
+.table-wrap {
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 640px) {
+  .topbar {
+    height: auto;
+    min-height: 58px;
+    padding: 8px 12px;
+    gap: 8px;
+  }
+  .page-title-bar {
+    font-size: 15px;
+  }
+  .user-pill {
+    padding: 4px 8px;
+    font-size: 11.5px;
+  }
+  .role-tag {
+    display: none;
+  }
+  .hero-banner {
+    padding: 18px 16px;
+    border-radius: 12px;
+  }
+  .hero-banner h1 {
+    font-size: 20px;
+  }
+  .hero-banner p {
+    font-size: 13px;
+  }
+  .hero-actions {
+    width: 100%;
+  }
+  .hero-actions .btn {
+    flex: 1;
+    min-height: 42px;
+    font-size: 13px;
+  }
+  .kpi-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .kpi-card {
+    padding: 12px;
+  }
+  .kpi-value {
+    font-size: 19px;
+    word-break: break-word;
+  }
+  .kpi-label {
+    font-size: 10.5px;
+  }
+  .kpi-meta {
+    font-size: 11px;
+  }
+  .card-header {
+    padding: 12px 14px;
+    align-items: stretch;
+  }
+  .card-body {
+    padding: 14px;
+  }
+  .toolbar {
+    width: 100%;
+  }
+  .search-box {
+    min-width: 100%;
+  }
+  .select-sm {
+    width: 100%;
+    min-height: 40px;
+    font-size: 15px;
+  }
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  /* Prevent mobile Safari auto-zoom on inputs */
+  .form-field input,
+  .form-field select,
+  .form-field textarea,
+  .search-box input {
+    font-size: 16px;
+    min-height: 42px;
+  }
+  .form-actions .btn {
+    flex: 1;
+    min-height: 42px;
+  }
+  .tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 4px;
+  }
+  .tab-btn {
+    white-space: nowrap;
+    flex-shrink: 0;
+    font-size: 12.5px;
+  }
+  .summary-chip {
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+  .dev-grid {
+    grid-template-columns: 1fr;
+  }
+  .exh-cards {
+    grid-template-columns: 1fr;
+  }
+  .app-footer {
+    padding: 14px 12px;
+    font-size: 11.5px;
+    text-align: center;
+    justify-content: center;
+  }
+  .modal-card {
+    max-width: 100%;
+    border-radius: 12px;
+  }
+  .modal-body {
+    padding: 14px;
+  }
+  .toast {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    max-width: none;
+    text-align: center;
+  }
+}
+
 /* Print Stylesheet */
 @media print {
   body {
